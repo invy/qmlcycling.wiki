@@ -1,4 +1,4 @@
-# Building 101.
+# Building 101
 
 ## Building for Linux/Windows/etc.
 
