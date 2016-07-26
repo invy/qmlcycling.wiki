@@ -7,4 +7,4 @@
 3. Download and install Android SDK & NDK
 4. Update and configure Android SDK, add a simulated device.
 5. Follow this guide (http://doc.qt.io/qt-5/androidgs.html) to configure QtCreator to work with Android SDK/NDK. Basically you need to specify correct paths. You don't necessarily need Apache Ant, since QtCreator can use Gradle.
-6. clone repository and open .pro file in QtCreator. If you've configured everything properly, then QtCreator should take care of anything. The biggest problem could arise, when you are configuring Build Kits.
+6. clone repository and open .pro file in QtCreator. If you've configured everything properly, then QtCreator should take care of everything. The biggest problem could arise, when you are configuring Build Kits.
